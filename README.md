@@ -1,4 +1,4 @@
-# Service Status Monitor
+# Service Status Monitor (Branch Version)
 
 Automated uptime and response-time monitoring stack built with Python, PostgreSQL 17, Docker Compose, Grafana, and GitHub Actions CI/CD.
 
