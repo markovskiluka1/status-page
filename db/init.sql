@@ -1,0 +1,7 @@
+﻿CREATE TABLE checks (
+    id SERIAL PRIMARY KEY,
+    checked_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    url TEXT NOT NULL,
+    up BOOLEAN NOT NULL,
+    seconds DOUBLE PRECISION
+);
