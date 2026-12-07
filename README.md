@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Service Status Monitor (Main Version)
+=======
+# Service Status Monitor (Branch Version)
+>>>>>>> conflict-demo
 
 Automated uptime and response-time monitoring stack built with Python, PostgreSQL 17, Docker Compose, Grafana, and GitHub Actions CI/CD.
 
