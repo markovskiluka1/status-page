@@ -1,5 +1,7 @@
 from unittest.mock import MagicMock, patch
+
 import requests
+
 from app.checker import SITES, check
 
 
